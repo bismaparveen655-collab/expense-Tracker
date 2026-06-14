@@ -1,0 +1,12 @@
+[
+    {
+        "date": "2026-5-12",
+        "category": "oil",
+        "amount": 200.0
+    },
+    {
+        "date": "2026-5-4",
+        "category": "food",
+        "amount": 4000.0
+    }
+]
